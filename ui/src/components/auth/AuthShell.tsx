@@ -6,6 +6,7 @@
 // Mobile collapses to the single card column. The form column scrolls and stays
 // centered so tall (sign-up) forms never clip on short viewports. Palette is the
 // app's blacks/greys with one warm CTA accent.
+//Carries the giant faded "dograh" imprint along its bottom.
 
 import type { ReactNode } from "react";
 
